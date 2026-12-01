@@ -8,7 +8,11 @@ These repositories are Overturo's open edges: the SDKs, the schemas and conforma
 
 The Overturo connector is a remote server at `https://overturo.com/mcp/v1/agent`; accounts in the United Kingdom, the European Union and Switzerland connect at `overturo.co.uk`, `overturo.eu` and `overturo.ch`. Documentation: <https://overturo.com/developers/mcp>.
 
-- Claude Code: `/plugin install overturo --marketplace overturo/plugins`
+- Claude Code, one plugin per host (install the one for the host your account lives on):
+  - overturo.com: `/plugin install overturo --marketplace overturo/plugins`
+  - overturo.co.uk: `/plugin install overturo-uk --marketplace overturo/plugins`
+  - overturo.eu: `/plugin install overturo-eu --marketplace overturo/plugins`
+  - overturo.ch: `/plugin install overturo-ch --marketplace overturo/plugins`
 - Gemini CLI: `gemini extensions install https://github.com/overturo/gemini-cli-extension`
 - Antigravity CLI: `agy plugin install https://github.com/overturo/plugins`
 
@@ -32,7 +36,7 @@ The Overturo connector is a remote server at `https://overturo.com/mcp/v1/agent`
 
 **Assistants**
 
-- [plugins](https://github.com/overturo/plugins) — the Overturo plugin for Claude Code and Antigravity CLI: nine skills and the connector.
+- [plugins](https://github.com/overturo/plugins) — the Overturo plugins for Claude Code, one per host, and the plugin for Antigravity CLI: nine skills and the connector.
 - [gemini-cli-extension](https://github.com/overturo/gemini-cli-extension) — the same plugin as a Gemini CLI extension.
 
 ## Governance
